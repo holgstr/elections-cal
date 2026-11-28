@@ -7,33 +7,33 @@
       "odds_format": "party",
       "prices": {
         "PAN": 3.9,
-        "PRI": 2.4,
-        "PT": 0.45,
-        "PVEM": 0.2,
-        "MC": 1.8,
-        "Morena": 83.85
+        "PRI": 2.3,
+        "PT": 0.4,
+        "PVEM": 0.15,
+        "MC": 1.75,
+        "Morena": 84.7
       }
     },
     "next-french-presidential-election": {
       "odds_format": "candidates",
       "prices": {
         "Marine Le Pen": 44.15,
-        "Jordan Bardella": 1.25,
-        "Éric Zemmour": 0.35,
-        "Édouard Philippe": 3.85,
-        "David Lisnard": 26.15,
+        "Jordan Bardella": 1.05,
+        "Éric Zemmour": 0.25,
+        "Édouard Philippe": 3.7,
+        "David Lisnard": 25.15,
         "Xavier Bertrand": 0.05,
         "Laurent Wauquiez": 0.05,
         "François Ruffin": 0.05,
         "Gabriel Attal": 0.35,
-        "Bruno Retailleau": 0.35,
-        "François Hollande": 4.15,
-        "Raphaël Glucksmann": 1.15,
+        "Bruno Retailleau": 0.45,
+        "François Hollande": 5.95,
+        "Raphaël Glucksmann": 0.95,
         "Jean-Luc Mélenchon": 14.5,
         "Marine Tondelier": 0.05,
         "Fabien Roussel": 0.05,
         "Olivier Faure": 0.05,
-        "Dominique de Villepin": 1.3,
+        "Dominique de Villepin": 0.95,
         "Ségolène Royal": 0.05,
         "François Asselineau": 0.05,
         "Clémentine Autain": 0.05,
@@ -58,23 +58,23 @@
         "Yannick Jadot": 0.05,
         "François Baroin": 0.05,
         "Marion Maréchal": 0.05,
-        "Christine Lagarde": 3.45,
+        "Christine Lagarde": 3.05,
         "Natacha Polony": 0.05,
         "Anasse Kazib": 0.05,
         "Sylvain Durif": 0.05,
-        "Teddy Riner": 0.35,
-        "Emmanuel Macron": 0.15
+        "Teddy Riner": 0.25,
+        "Emmanuel Macron": 0.05
       }
     },
     "nigerian-presidential-election-winner-20260602162945585": {
       "odds_format": "candidates",
       "prices": {
-        "Rotimi Amaechi": 0.25,
+        "Rotimi Amaechi": 0.2,
         "Rabiu Kwankwaso": 0.15,
-        "Peter Obi": 26.0,
-        "Bola Tinubu": 69.0,
-        "Omoyele Sowore": 0.55,
-        "Atiku Abubakar": 3.5,
+        "Peter Obi": 28.5,
+        "Bola Tinubu": 68.5,
+        "Omoyele Sowore": 0.5,
+        "Atiku Abubakar": 3.25,
         "Seyi Makinde": 0.6,
         "Sandy Onor": 0.15
       }
