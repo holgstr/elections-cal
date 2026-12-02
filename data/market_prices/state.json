@@ -123906,27 +123906,27 @@
           "slug": "mexico-legislative-election-winner",
           "prices": {
             "PAN": 3.75,
-            "PRI": 2.35,
+            "PRI": 2.3,
             "PT": 0.4,
             "PVEM": 0.15,
             "MC": 2.05,
-            "Morena": 85.75
+            "Morena": 86.35
           }
         },
         "presidential:FR": {
           "slug": "next-french-presidential-election",
           "prices": {
-            "Marine Le Pen": 47.45,
-            "Jordan Bardella": 1.25,
+            "Marine Le Pen": 46.65,
+            "Jordan Bardella": 1.5,
             "Éric Zemmour": 0.15,
-            "Édouard Philippe": 3.65,
-            "David Lisnard": 26.85,
+            "Édouard Philippe": 2.25,
+            "David Lisnard": 26.8,
             "Xavier Bertrand": 0.15,
             "Laurent Wauquiez": 0.05,
             "François Ruffin": 0.05,
             "Gabriel Attal": 0.25,
             "Bruno Retailleau": 0.25,
-            "François Hollande": 4.75,
+            "François Hollande": 4.6,
             "Raphaël Glucksmann": 1.15,
             "Jean-Luc Mélenchon": 14.5,
             "Marine Tondelier": 0.05,

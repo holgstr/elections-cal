@@ -20,12 +20,12 @@
       "party": null,
       "election_date": "2027-04-11",
       "election_title": "President — Round 1",
-      "max_change_pp": 4.6,
+      "max_change_pp": 4.55,
       "changes": [
         {
           "name": "David Lisnard",
-          "current_pct": 26.85,
-          "change_pp": 4.6,
+          "current_pct": 26.8,
+          "change_pp": 4.55,
           "direction": "up",
           "since_date": "2026-11-30",
           "reference_pct": 22.25,
@@ -36,12 +36,12 @@
       "prices": [
         {
           "name": "Marine Le Pen",
-          "current_pct": 47.45
+          "current_pct": 46.65
         },
         {
           "name": "David Lisnard",
-          "current_pct": 26.85,
-          "change_pp": 4.6,
+          "current_pct": 26.8,
+          "change_pp": 4.55,
           "direction": "up",
           "since_date": "2026-11-30",
           "reference_pct": 22.25,
@@ -54,11 +54,7 @@
         },
         {
           "name": "François Hollande",
-          "current_pct": 4.75
-        },
-        {
-          "name": "Édouard Philippe",
-          "current_pct": 3.65
+          "current_pct": 4.6
         }
       ]
     },

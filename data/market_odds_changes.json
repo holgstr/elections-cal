@@ -7,7 +7,7 @@
   "by_slug": {
     "next-french-presidential-election": {
       "David Lisnard": {
-        "change_pp": 4.6,
+        "change_pp": 4.55,
         "direction": "up",
         "reference_date": "2026-11-30",
         "reference_pct": 22.25,
@@ -27,7 +27,7 @@
   "by_market_id": {
     "presidential:FR": {
       "David Lisnard": {
-        "change_pp": 4.6,
+        "change_pp": 4.55,
         "direction": "up",
         "reference_date": "2026-11-30",
         "reference_pct": 22.25,
