@@ -6,8 +6,15 @@
   "threshold_pp": 4,
   "by_slug": {
     "next-french-presidential-election": {
+      "Marine Le Pen": {
+        "change_pp": 5.1,
+        "direction": "down",
+        "reference_date": "2026-12-03",
+        "reference_pct": 47.75,
+        "window": "2d"
+      },
       "David Lisnard": {
-        "change_pp": 5.8,
+        "change_pp": 6.1,
         "direction": "up",
         "reference_date": "2026-12-03",
         "reference_pct": 25.15,
@@ -16,7 +23,7 @@
     },
     "nigerian-presidential-election-winner-20260602162945585": {
       "Peter Obi": {
-        "change_pp": 6.5,
+        "change_pp": 7.0,
         "direction": "down",
         "reference_date": "2026-12-03",
         "reference_pct": 17.0,
@@ -33,8 +40,15 @@
   },
   "by_market_id": {
     "presidential:FR": {
+      "Marine Le Pen": {
+        "change_pp": 5.1,
+        "direction": "down",
+        "reference_date": "2026-12-03",
+        "reference_pct": 47.75,
+        "window": "2d"
+      },
       "David Lisnard": {
-        "change_pp": 5.8,
+        "change_pp": 6.1,
         "direction": "up",
         "reference_date": "2026-12-03",
         "reference_pct": 25.15,
@@ -43,7 +57,7 @@
     },
     "presidential:NG": {
       "Peter Obi": {
-        "change_pp": 6.5,
+        "change_pp": 7.0,
         "direction": "down",
         "reference_date": "2026-12-03",
         "reference_pct": 17.0,
