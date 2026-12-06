@@ -11,29 +11,29 @@
         "PT": 0.4,
         "PVEM": 0.15,
         "MC": 1.95,
-        "Morena": 86.3
+        "Morena": 85.5
       }
     },
     "next-french-presidential-election": {
       "odds_format": "candidates",
       "prices": {
         "Marine Le Pen": 41.05,
-        "Jordan Bardella": 1.65,
+        "Jordan Bardella": 1.55,
         "Éric Zemmour": 0.15,
-        "Édouard Philippe": 1.95,
-        "David Lisnard": 32.4,
+        "Édouard Philippe": 1.85,
+        "David Lisnard": 34.35,
         "Xavier Bertrand": 0.05,
         "Laurent Wauquiez": 0.05,
         "François Ruffin": 0.05,
         "Gabriel Attal": 0.25,
         "Bruno Retailleau": 0.15,
-        "François Hollande": 4.95,
+        "François Hollande": 4.9,
         "Raphaël Glucksmann": 0.95,
         "Jean-Luc Mélenchon": 14.5,
         "Marine Tondelier": 0.05,
         "Fabien Roussel": 0.05,
         "Olivier Faure": 0.05,
-        "Dominique de Villepin": 1.15,
+        "Dominique de Villepin": 1.05,
         "Ségolène Royal": 0.05,
         "François Asselineau": 0.05,
         "Clémentine Autain": 0.05,
@@ -63,7 +63,7 @@
         "Anasse Kazib": 0.05,
         "Sylvain Durif": 0.05,
         "Teddy Riner": 0.15,
-        "Emmanuel Macron": 0.9
+        "Emmanuel Macron": 0.65
       }
     },
     "nigerian-presidential-election-winner-20260602162945585": {
@@ -71,7 +71,7 @@
       "prices": {
         "Rotimi Amaechi": 0.25,
         "Rabiu Kwankwaso": 0.25,
-        "Peter Obi": 10.0,
+        "Peter Obi": 12.0,
         "Bola Tinubu": 85.5,
         "Omoyele Sowore": 0.6,
         "Atiku Abubakar": 3.25,
