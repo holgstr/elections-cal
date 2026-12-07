@@ -8,32 +8,32 @@
       "prices": {
         "PAN": 4.45,
         "PRI": 2.4,
-        "PT": 0.45,
+        "PT": 0.4,
         "PVEM": 0.15,
         "MC": 2.05,
-        "Morena": 85.2
+        "Morena": 85.75
       }
     },
     "next-french-presidential-election": {
       "odds_format": "candidates",
       "prices": {
-        "Marine Le Pen": 39.75,
-        "Jordan Bardella": 1.55,
+        "Marine Le Pen": 37.7,
+        "Jordan Bardella": 1.25,
         "Éric Zemmour": 0.15,
-        "Édouard Philippe": 1.75,
-        "David Lisnard": 33.95,
+        "Édouard Philippe": 1.7,
+        "David Lisnard": 36.15,
         "Xavier Bertrand": 0.05,
         "Laurent Wauquiez": 0.05,
         "François Ruffin": 0.05,
         "Gabriel Attal": 0.25,
         "Bruno Retailleau": 0.05,
-        "François Hollande": 4.75,
-        "Raphaël Glucksmann": 1.45,
+        "François Hollande": 5.0,
+        "Raphaël Glucksmann": 1.75,
         "Jean-Luc Mélenchon": 14.5,
         "Marine Tondelier": 0.05,
         "Fabien Roussel": 0.05,
         "Olivier Faure": 0.05,
-        "Dominique de Villepin": 1.75,
+        "Dominique de Villepin": 1.45,
         "Ségolène Royal": 0.05,
         "François Asselineau": 0.05,
         "Clémentine Autain": 0.05,
@@ -52,7 +52,7 @@
         "Sarah Knafo": 0.15,
         "Juan Branco": 0.05,
         "Clémence Guetté": 0.05,
-        "Sébastien Lecornu": 0.1,
+        "Sébastien Lecornu": 0.05,
         "Karim Bouamrane": 0.05,
         "Lucie Castets": 0.05,
         "Yannick Jadot": 0.05,
@@ -69,14 +69,14 @@
     "nigerian-presidential-election-winner-20260602162945585": {
       "odds_format": "candidates",
       "prices": {
-        "Rotimi Amaechi": 0.3,
-        "Rabiu Kwankwaso": 0.4,
-        "Peter Obi": 11.0,
-        "Bola Tinubu": 86.5,
+        "Rotimi Amaechi": 0.25,
+        "Rabiu Kwankwaso": 0.35,
+        "Peter Obi": 12.5,
+        "Bola Tinubu": 83.0,
         "Omoyele Sowore": 0.6,
-        "Atiku Abubakar": 3.6,
-        "Seyi Makinde": 0.25,
-        "Sandy Onor": 0.25
+        "Atiku Abubakar": 4.3,
+        "Seyi Makinde": 0.2,
+        "Sandy Onor": 0.2
       }
     }
   }
