@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "date_precision": "estimated",
-    "country": "Haiti",
-    "country_code": "HT",
-    "title": "President — Round 2",
-    "type": "presidential",
-    "level": "federal",
-    "groups": [
-      "major"
-    ],
-    "offices": [
-      "President"
-    ],
-    "source": "curated"
-  },
-  {
     "date": "2026-12-22",
     "date_precision": "exact",
     "country": "South Sudan",
