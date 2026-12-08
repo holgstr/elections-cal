@@ -50,7 +50,59 @@
         },
         {
           "name": "Atiku Abubakar",
-          "current_pct": 4.3
+          "current_pct": 4.15
+        }
+      ]
+    },
+    {
+      "market_id": "presidential:FR",
+      "slug": "next-french-presidential-election",
+      "category": "presidential",
+      "odds_format": "candidates",
+      "min_pct": 3,
+      "country_code": "FR",
+      "state_code": null,
+      "city_code": null,
+      "contest": "President",
+      "market_label": "Presidential election",
+      "party": null,
+      "election_date": "2027-04-11",
+      "election_title": "President — Round 1",
+      "max_change_pp": 4.0,
+      "changes": [
+        {
+          "name": "Jean-Luc Mélenchon",
+          "current_pct": 10.5,
+          "change_pp": 4.0,
+          "direction": "down",
+          "since_date": "2026-12-06",
+          "reference_pct": 14.5,
+          "change_days": 2,
+          "window": "2d"
+        }
+      ],
+      "prices": [
+        {
+          "name": "Marine Le Pen",
+          "current_pct": 37.95
+        },
+        {
+          "name": "David Lisnard",
+          "current_pct": 37.05
+        },
+        {
+          "name": "Jean-Luc Mélenchon",
+          "current_pct": 10.5,
+          "change_pp": 4.0,
+          "direction": "down",
+          "since_date": "2026-12-06",
+          "reference_pct": 14.5,
+          "change_days": 2,
+          "window": "2d"
+        },
+        {
+          "name": "François Hollande",
+          "current_pct": 4.2
         }
       ]
     }
