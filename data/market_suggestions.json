@@ -35,12 +35,12 @@
       ],
       "prices": [
         {
-          "name": "Marine Le Pen",
-          "current_pct": 37.95
+          "name": "David Lisnard",
+          "current_pct": 38.95
         },
         {
-          "name": "David Lisnard",
-          "current_pct": 37.05
+          "name": "Marine Le Pen",
+          "current_pct": 37.85
         },
         {
           "name": "Jean-Luc Mélenchon",
@@ -54,7 +54,7 @@
         },
         {
           "name": "François Hollande",
-          "current_pct": 4.8
+          "current_pct": 4.2
         }
       ]
     }

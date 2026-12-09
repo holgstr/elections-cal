@@ -124472,34 +124472,34 @@
         "national:MX:Chamber of Deputies:party_winner": {
           "slug": "mexico-legislative-election-winner",
           "prices": {
-            "PAN": 4.4,
+            "PAN": 4.3,
             "PRI": 2.4,
-            "PT": 0.4,
+            "PT": 0.45,
             "PVEM": 0.15,
-            "MC": 1.5,
-            "Morena": 85.75
+            "MC": 1.55,
+            "Morena": 89.2
           }
         },
         "presidential:FR": {
           "slug": "next-french-presidential-election",
           "prices": {
-            "Marine Le Pen": 37.95,
-            "Jordan Bardella": 1.35,
+            "Marine Le Pen": 37.85,
+            "Jordan Bardella": 1.45,
             "Éric Zemmour": 0.15,
             "Édouard Philippe": 1.55,
-            "David Lisnard": 37.05,
+            "David Lisnard": 38.95,
             "Xavier Bertrand": 0.05,
             "Laurent Wauquiez": 0.05,
             "François Ruffin": 0.05,
             "Gabriel Attal": 0.25,
-            "Bruno Retailleau": 0.15,
-            "François Hollande": 4.8,
-            "Raphaël Glucksmann": 1.65,
+            "Bruno Retailleau": 0.05,
+            "François Hollande": 4.2,
+            "Raphaël Glucksmann": 1.55,
             "Jean-Luc Mélenchon": 10.5,
             "Marine Tondelier": 0.05,
             "Fabien Roussel": 0.05,
             "Olivier Faure": 0.05,
-            "Dominique de Villepin": 1.5,
+            "Dominique de Villepin": 0.75,
             "Ségolène Royal": 0.05,
             "François Asselineau": 0.05,
             "Clémentine Autain": 0.05,
@@ -124524,7 +124524,7 @@
             "Yannick Jadot": 0.05,
             "François Baroin": 0.05,
             "Marion Maréchal": 0.05,
-            "Christine Lagarde": 0.55,
+            "Christine Lagarde": 0.45,
             "Natacha Polony": 0.05,
             "Anasse Kazib": 0.05,
             "Sylvain Durif": 0.05,
@@ -124535,12 +124535,12 @@
         "presidential:NG": {
           "slug": "nigerian-presidential-election-winner-20260602162945585",
           "prices": {
-            "Rotimi Amaechi": 0.25,
+            "Rotimi Amaechi": 0.3,
             "Rabiu Kwankwaso": 0.3,
-            "Peter Obi": 13.0,
+            "Peter Obi": 12.5,
             "Bola Tinubu": 84.0,
             "Omoyele Sowore": 0.5,
-            "Atiku Abubakar": 4.15,
+            "Atiku Abubakar": 3.35,
             "Seyi Makinde": 0.2,
             "Sandy Onor": 0.2
           }
