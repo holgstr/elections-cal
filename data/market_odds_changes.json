@@ -15,11 +15,11 @@
       }
     },
     "nigerian-presidential-election-winner-20260602162945585": {
-      "Bola Tinubu": {
-        "change_pp": 4.5,
-        "direction": "up",
+      "Peter Obi": {
+        "change_pp": 4.0,
+        "direction": "down",
         "reference_date": "2026-12-10",
-        "reference_pct": 84.0,
+        "reference_pct": 14.0,
         "window": "2d"
       }
     }
@@ -35,11 +35,11 @@
       }
     },
     "presidential:NG": {
-      "Bola Tinubu": {
-        "change_pp": 4.5,
-        "direction": "up",
+      "Peter Obi": {
+        "change_pp": 4.0,
+        "direction": "down",
         "reference_date": "2026-12-10",
-        "reference_pct": 84.0,
+        "reference_pct": 14.0,
         "window": "2d"
       }
     }
