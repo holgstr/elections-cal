@@ -125286,14 +125286,14 @@
             "PT": 0.4,
             "PVEM": 0.15,
             "MC": 1.15,
-            "Morena": 92.65
+            "Morena": 92.55
           }
         },
         "presidential:FR": {
           "slug": "next-french-presidential-election",
           "prices": {
-            "Marine Le Pen": 45.55,
-            "Jordan Bardella": 1.65,
+            "Marine Le Pen": 45.85,
+            "Jordan Bardella": 1.75,
             "Éric Zemmour": 0.05,
             "Édouard Philippe": 1.35,
             "David Lisnard": 32.45,
@@ -125303,7 +125303,7 @@
             "Gabriel Attal": 0.35,
             "Bruno Retailleau": 0.05,
             "François Hollande": 2.45,
-            "Raphaël Glucksmann": 3.7,
+            "Raphaël Glucksmann": 3.65,
             "Jean-Luc Mélenchon": 9.5,
             "Marine Tondelier": 0.05,
             "Fabien Roussel": 0.05,
@@ -125338,7 +125338,7 @@
             "Anasse Kazib": 0.05,
             "Sylvain Durif": 0.05,
             "Teddy Riner": 0.15,
-            "Emmanuel Macron": 0.45,
+            "Emmanuel Macron": 0.55,
             "Bruno Le Maire": 0.05,
             "Manuel Valls": 0.05,
             "Jean-Marc Jancovici": 0.05,
@@ -125353,10 +125353,10 @@
           "prices": {
             "Rotimi Amaechi": 0.15,
             "Rabiu Kwankwaso": 0.2,
-            "Peter Obi": 15.5,
-            "Bola Tinubu": 83.0,
+            "Peter Obi": 17.0,
+            "Bola Tinubu": 82.0,
             "Omoyele Sowore": 0.15,
-            "Atiku Abubakar": 2.15,
+            "Atiku Abubakar": 2.1,
             "Seyi Makinde": 0.15,
             "Sandy Onor": 0.15
           }
