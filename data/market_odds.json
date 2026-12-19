@@ -8,27 +8,27 @@
       "prices": {
         "PAN": 4.3,
         "PRI": 2.4,
-        "PT": 0.4,
+        "PT": 0.3,
         "PVEM": 0.15,
         "MC": 1.05,
-        "Morena": 92.55
+        "Morena": 92.65
       }
     },
     "next-french-presidential-election": {
       "odds_format": "candidates",
       "prices": {
-        "Marine Le Pen": 46.65,
-        "Jordan Bardella": 1.95,
+        "Marine Le Pen": 46.15,
+        "Jordan Bardella": 2.15,
         "Éric Zemmour": 0.05,
         "Édouard Philippe": 1.25,
-        "David Lisnard": 32.15,
+        "David Lisnard": 31.65,
         "Xavier Bertrand": 0.05,
         "Laurent Wauquiez": 0.05,
         "François Ruffin": 0.05,
-        "Gabriel Attal": 0.45,
+        "Gabriel Attal": 0.4,
         "Bruno Retailleau": 0.05,
-        "François Hollande": 2.45,
-        "Raphaël Glucksmann": 4.0,
+        "François Hollande": 2.75,
+        "Raphaël Glucksmann": 3.25,
         "Jean-Luc Mélenchon": 9.5,
         "Marine Tondelier": 0.05,
         "Fabien Roussel": 0.05,
@@ -63,7 +63,7 @@
         "Anasse Kazib": 0.05,
         "Sylvain Durif": 0.05,
         "Teddy Riner": 0.15,
-        "Emmanuel Macron": 0.55,
+        "Emmanuel Macron": 0.45,
         "Bruno Le Maire": 0.05,
         "Manuel Valls": 0.05,
         "Jean-Marc Jancovici": 0.05,
@@ -81,9 +81,9 @@
         "Peter Obi": 15.0,
         "Bola Tinubu": 84.0,
         "Omoyele Sowore": 0.15,
-        "Atiku Abubakar": 2.15,
+        "Atiku Abubakar": 2.1,
         "Seyi Makinde": 0.1,
-        "Sandy Onor": 0.15
+        "Sandy Onor": 0.1
       }
     }
   }
