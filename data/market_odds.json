@@ -7,7 +7,7 @@
       "odds_format": "party",
       "prices": {
         "PAN": 4.25,
-        "PRI": 2.25,
+        "PRI": 2.4,
         "PT": 0.4,
         "PVEM": 0.15,
         "MC": 1.05,
@@ -17,18 +17,18 @@
     "next-french-presidential-election": {
       "odds_format": "candidates",
       "prices": {
-        "Marine Le Pen": 47.05,
+        "Marine Le Pen": 48.35,
         "Jordan Bardella": 1.95,
         "Éric Zemmour": 0.05,
-        "Édouard Philippe": 1.45,
-        "David Lisnard": 30.15,
+        "Édouard Philippe": 1.55,
+        "David Lisnard": 30.55,
         "Xavier Bertrand": 0.15,
         "Laurent Wauquiez": 0.05,
         "François Ruffin": 0.05,
         "Gabriel Attal": 0.35,
         "Bruno Retailleau": 0.05,
-        "François Hollande": 3.45,
-        "Raphaël Glucksmann": 2.6,
+        "François Hollande": 3.3,
+        "Raphaël Glucksmann": 2.65,
         "Jean-Luc Mélenchon": 8.5,
         "Marine Tondelier": 0.05,
         "Fabien Roussel": 0.05,
@@ -58,12 +58,12 @@
         "Yannick Jadot": 0.05,
         "François Baroin": 0.05,
         "Marion Maréchal": 0.05,
-        "Christine Lagarde": 0.45,
+        "Christine Lagarde": 0.5,
         "Natacha Polony": 0.05,
         "Anasse Kazib": 0.05,
         "Sylvain Durif": 0.05,
         "Teddy Riner": 0.15,
-        "Emmanuel Macron": 0.65,
+        "Emmanuel Macron": 0.55,
         "Bruno Le Maire": 0.05,
         "Manuel Valls": 0.05,
         "Jean-Marc Jancovici": 0.05,
@@ -81,14 +81,14 @@
     "nigerian-presidential-election-winner-20260602162945585": {
       "odds_format": "candidates",
       "prices": {
-        "Rotimi Amaechi": 0.15,
-        "Rabiu Kwankwaso": 0.15,
-        "Peter Obi": 14.0,
+        "Rotimi Amaechi": 0.1,
+        "Rabiu Kwankwaso": 0.05,
+        "Peter Obi": 14.5,
         "Bola Tinubu": 85.5,
-        "Omoyele Sowore": 0.15,
-        "Atiku Abubakar": 1.1,
-        "Seyi Makinde": 0.1,
-        "Sandy Onor": 0.1
+        "Omoyele Sowore": 0.1,
+        "Atiku Abubakar": 1.05,
+        "Seyi Makinde": 0.05,
+        "Sandy Onor": 0.05
       }
     }
   }
