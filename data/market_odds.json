@@ -6,28 +6,28 @@
     "mexico-legislative-election-winner": {
       "odds_format": "party",
       "prices": {
-        "PAN": 4.15,
-        "PRI": 2.25,
+        "PAN": 4.1,
+        "PRI": 2.15,
         "PT": 0.4,
         "PVEM": 0.15,
-        "MC": 0.45,
-        "Morena": 93.6
+        "MC": 0.4,
+        "Morena": 93.65
       }
     },
     "next-french-presidential-election": {
       "odds_format": "candidates",
       "prices": {
-        "Marine Le Pen": 48.65,
+        "Marine Le Pen": 48.35,
         "Jordan Bardella": 1.9,
         "Éric Zemmour": 0.05,
-        "Édouard Philippe": 1.45,
-        "David Lisnard": 30.05,
+        "Édouard Philippe": 1.35,
+        "David Lisnard": 30.65,
         "Xavier Bertrand": 0.15,
         "Laurent Wauquiez": 0.05,
         "François Ruffin": 0.05,
         "Gabriel Attal": 0.35,
         "Bruno Retailleau": 0.05,
-        "François Hollande": 4.5,
+        "François Hollande": 4.0,
         "Raphaël Glucksmann": 2.55,
         "Jean-Luc Mélenchon": 8.5,
         "Marine Tondelier": 0.05,
@@ -58,7 +58,7 @@
         "Yannick Jadot": 0.05,
         "François Baroin": 0.05,
         "Marion Maréchal": 0.05,
-        "Christine Lagarde": 0.45,
+        "Christine Lagarde": 0.4,
         "Natacha Polony": 0.05,
         "Anasse Kazib": 0.05,
         "Sylvain Durif": 0.05,
@@ -81,11 +81,11 @@
     "nigerian-presidential-election-winner-20260602162945585": {
       "odds_format": "candidates",
       "prices": {
-        "Rotimi Amaechi": 0.1,
+        "Rotimi Amaechi": 0.05,
         "Rabiu Kwankwaso": 0.05,
         "Peter Obi": 14.0,
         "Bola Tinubu": 86.0,
-        "Omoyele Sowore": 0.1,
+        "Omoyele Sowore": 0.05,
         "Atiku Abubakar": 1.85,
         "Seyi Makinde": 0.05,
         "Sandy Onor": 0.05
