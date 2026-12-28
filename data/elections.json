@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "date_precision": "exact",
-    "country": "South Sudan",
-    "country_code": "SS",
-    "state": null,
-    "state_code": null,
-    "title": "General",
-    "type": "combined",
-    "level": "federal",
-    "groups": [
-      "major"
-    ],
-    "sections": [
-      {
-        "label": "National Legislature",
-        "level": "federal",
-        "offices": [
-          "National Legislature"
-        ]
-      },
-      {
-        "label": "President",
-        "level": "federal",
-        "offices": [
-          "President"
-        ]
-      }
-    ],
-    "source": "aggregated"
-  },
-  {
     "date": "2027-01-16",
     "date_precision": "exact",
     "country": "Nigeria",
