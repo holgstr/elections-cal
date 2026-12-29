@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "baselines": {
     "de-state:BE::CDU": {
       "pct": 23.0,
@@ -126290,6 +126290,99 @@
             "Rabiu Kwankwaso": 0.05,
             "Peter Obi": 13.0,
             "Bola Tinubu": 86.0,
+            "Omoyele Sowore": 0.05,
+            "Atiku Abubakar": 1.2,
+            "Seyi Makinde": 0.05,
+            "Sandy Onor": 0.05
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "markets": {
+        "national:MX:Chamber of Deputies:party_winner": {
+          "slug": "mexico-legislative-election-winner",
+          "prices": {
+            "PAN": 4.45,
+            "PRI": 2.35,
+            "PT": 0.4,
+            "PVEM": 0.35,
+            "MC": 0.4,
+            "Morena": 93.1
+          }
+        },
+        "presidential:FR": {
+          "slug": "next-french-presidential-election",
+          "prices": {
+            "Marine Le Pen": 48.95,
+            "Jordan Bardella": 1.25,
+            "Éric Zemmour": 0.15,
+            "Édouard Philippe": 1.75,
+            "David Lisnard": 27.85,
+            "Xavier Bertrand": 0.15,
+            "Laurent Wauquiez": 0.05,
+            "François Ruffin": 0.05,
+            "Gabriel Attal": 0.15,
+            "Bruno Retailleau": 0.05,
+            "François Hollande": 4.5,
+            "Raphaël Glucksmann": 2.45,
+            "Jean-Luc Mélenchon": 8.5,
+            "Marine Tondelier": 0.05,
+            "Fabien Roussel": 0.05,
+            "Olivier Faure": 0.05,
+            "Dominique de Villepin": 1.65,
+            "Ségolène Royal": 0.05,
+            "François Asselineau": 0.05,
+            "Clémentine Autain": 0.05,
+            "Nicolas Dupont-Aignan": 0.05,
+            "Michel Barnier": 0.05,
+            "Valérie Pécresse": 0.05,
+            "François Bayrou": 0.05,
+            "Élisabeth Borne": 0.05,
+            "Yaël Braun-Pivet": 0.05,
+            "Jean Castex": 0.05,
+            "Gérald Darmanin": 0.05,
+            "Carole Delga": 0.05,
+            "Bernard Cazeneuve": 0.05,
+            "Manuel Bompard": 0.05,
+            "Mathilde Panot": 0.05,
+            "Sarah Knafo": 0.05,
+            "Juan Branco": 0.05,
+            "Clémence Guetté": 0.05,
+            "Sébastien Lecornu": 0.15,
+            "Karim Bouamrane": 0.15,
+            "Lucie Castets": 0.05,
+            "Yannick Jadot": 0.05,
+            "François Baroin": 0.05,
+            "Marion Maréchal": 0.05,
+            "Christine Lagarde": 0.4,
+            "Natacha Polony": 0.05,
+            "Anasse Kazib": 0.05,
+            "Sylvain Durif": 0.05,
+            "Teddy Riner": 0.1,
+            "Emmanuel Macron": 0.55,
+            "Bruno Le Maire": 0.05,
+            "Manuel Valls": 0.05,
+            "Jean-Marc Jancovici": 0.05,
+            "Philippe Poutou": 0.05,
+            "Patrick Sébastien": 0.05,
+            "Florian Philippot": 0.05,
+            "Francis Lalanne": 0.05,
+            "Jean Lassalle": 0.05,
+            "Delphine Batho": 0.05,
+            "Jean-Michel Fauvergue": 0.05,
+            "Nathalie Arthaud": 0.05,
+            "Thierry Breton": 0.05
+          }
+        },
+        "presidential:NG": {
+          "slug": "nigerian-presidential-election-winner-20260602162945585",
+          "prices": {
+            "Rotimi Amaechi": 0.05,
+            "Rabiu Kwankwaso": 0.05,
+            "Peter Obi": 11.5,
+            "Bola Tinubu": 86.5,
             "Omoyele Sowore": 0.05,
             "Atiku Abubakar": 1.2,
             "Seyi Makinde": 0.05,
