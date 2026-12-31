@@ -36,7 +36,7 @@
       "prices": [
         {
           "name": "Bola Tinubu",
-          "current_pct": 85.5
+          "current_pct": 86.0
         },
         {
           "name": "Peter Obi",
@@ -50,7 +50,7 @@
         },
         {
           "name": "Atiku Abubakar",
-          "current_pct": 4.95
+          "current_pct": 5.0
         }
       ]
     }

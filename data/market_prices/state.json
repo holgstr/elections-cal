@@ -126490,12 +126490,12 @@
         "national:MX:Chamber of Deputies:party_winner": {
           "slug": "mexico-legislative-election-winner",
           "prices": {
-            "PAN": 4.4,
+            "PAN": 4.45,
             "PRI": 2.35,
-            "PT": 0.45,
-            "PVEM": 0.35,
+            "PT": 0.4,
+            "PVEM": 0.1,
             "MC": 0.35,
-            "Morena": 94.2
+            "Morena": 93.75
           }
         },
         "presidential:FR": {
@@ -126504,14 +126504,14 @@
             "Marine Le Pen": 48.35,
             "Jordan Bardella": 1.35,
             "Éric Zemmour": 0.15,
-            "Édouard Philippe": 1.25,
-            "David Lisnard": 29.45,
+            "Édouard Philippe": 1.15,
+            "David Lisnard": 29.15,
             "Xavier Bertrand": 0.25,
             "Laurent Wauquiez": 0.05,
             "François Ruffin": 0.05,
             "Gabriel Attal": 0.15,
-            "Bruno Retailleau": 0.1,
-            "François Hollande": 6.2,
+            "Bruno Retailleau": 0.15,
+            "François Hollande": 6.1,
             "Raphaël Glucksmann": 2.45,
             "Jean-Luc Mélenchon": 9.5,
             "Marine Tondelier": 0.05,
@@ -126542,7 +126542,7 @@
             "Yannick Jadot": 0.05,
             "François Baroin": 0.05,
             "Marion Maréchal": 0.05,
-            "Christine Lagarde": 0.45,
+            "Christine Lagarde": 0.7,
             "Natacha Polony": 0.05,
             "Anasse Kazib": 0.05,
             "Sylvain Durif": 0.05,
@@ -126568,9 +126568,9 @@
             "Rotimi Amaechi": 0.05,
             "Rabiu Kwankwaso": 0.05,
             "Peter Obi": 10.5,
-            "Bola Tinubu": 85.5,
+            "Bola Tinubu": 86.0,
             "Omoyele Sowore": 0.05,
-            "Atiku Abubakar": 4.95,
+            "Atiku Abubakar": 5.0,
             "Seyi Makinde": 0.05,
             "Sandy Onor": 0.05
           }
