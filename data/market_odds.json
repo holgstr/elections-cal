@@ -6,34 +6,34 @@
     "mexico-legislative-election-winner": {
       "odds_format": "party",
       "prices": {
-        "PAN": 4.45,
+        "PAN": 4.4,
         "PRI": 2.35,
         "PT": 0.45,
         "PVEM": 0.35,
         "MC": 0.35,
-        "Morena": 94.05
+        "Morena": 94.2
       }
     },
     "next-french-presidential-election": {
       "odds_format": "candidates",
       "prices": {
-        "Marine Le Pen": 48.45,
-        "Jordan Bardella": 1.25,
+        "Marine Le Pen": 48.35,
+        "Jordan Bardella": 1.35,
         "Éric Zemmour": 0.15,
-        "Édouard Philippe": 1.35,
-        "David Lisnard": 29.65,
-        "Xavier Bertrand": 0.15,
+        "Édouard Philippe": 1.25,
+        "David Lisnard": 29.45,
+        "Xavier Bertrand": 0.25,
         "Laurent Wauquiez": 0.05,
         "François Ruffin": 0.05,
         "Gabriel Attal": 0.15,
-        "Bruno Retailleau": 0.15,
-        "François Hollande": 5.0,
+        "Bruno Retailleau": 0.1,
+        "François Hollande": 6.2,
         "Raphaël Glucksmann": 2.45,
         "Jean-Luc Mélenchon": 9.5,
         "Marine Tondelier": 0.05,
         "Fabien Roussel": 0.05,
         "Olivier Faure": 0.05,
-        "Dominique de Villepin": 1.25,
+        "Dominique de Villepin": 1.15,
         "Ségolène Royal": 0.05,
         "François Asselineau": 0.05,
         "Clémentine Autain": 0.05,
@@ -58,7 +58,7 @@
         "Yannick Jadot": 0.05,
         "François Baroin": 0.05,
         "Marion Maréchal": 0.05,
-        "Christine Lagarde": 0.65,
+        "Christine Lagarde": 0.45,
         "Natacha Polony": 0.05,
         "Anasse Kazib": 0.05,
         "Sylvain Durif": 0.05,
@@ -86,7 +86,7 @@
         "Peter Obi": 10.5,
         "Bola Tinubu": 85.5,
         "Omoyele Sowore": 0.05,
-        "Atiku Abubakar": 3.85,
+        "Atiku Abubakar": 4.95,
         "Seyi Makinde": 0.05,
         "Sandy Onor": 0.05
       }
