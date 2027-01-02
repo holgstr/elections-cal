@@ -126676,29 +126676,29 @@
         "national:MX:Chamber of Deputies:party_winner": {
           "slug": "mexico-legislative-election-winner",
           "prices": {
-            "PAN": 4.05,
-            "PRI": 2.4,
+            "PAN": 4.25,
+            "PRI": 1.8,
             "PT": 0.4,
-            "PVEM": 0.15,
-            "MC": 0.35,
-            "Morena": 94.45
+            "PVEM": 0.3,
+            "MC": 0.4,
+            "Morena": 94.8
           }
         },
         "presidential:FR": {
           "slug": "next-french-presidential-election",
           "prices": {
-            "Marine Le Pen": 48.15,
-            "Jordan Bardella": 1.35,
+            "Marine Le Pen": 49.75,
+            "Jordan Bardella": 1.4,
             "Éric Zemmour": 0.15,
-            "Édouard Philippe": 1.15,
-            "David Lisnard": 29.05,
+            "Édouard Philippe": 1.45,
+            "David Lisnard": 27.75,
             "Xavier Bertrand": 0.45,
             "Laurent Wauquiez": 0.05,
             "François Ruffin": 0.05,
             "Gabriel Attal": 0.15,
             "Bruno Retailleau": 0.15,
-            "François Hollande": 6.45,
-            "Raphaël Glucksmann": 2.45,
+            "François Hollande": 5.7,
+            "Raphaël Glucksmann": 2.35,
             "Jean-Luc Mélenchon": 8.5,
             "Marine Tondelier": 0.05,
             "Fabien Roussel": 0.05,
@@ -126728,7 +126728,7 @@
             "Yannick Jadot": 0.05,
             "François Baroin": 0.05,
             "Marion Maréchal": 0.05,
-            "Christine Lagarde": 0.65,
+            "Christine Lagarde": 0.35,
             "Natacha Polony": 0.05,
             "Anasse Kazib": 0.05,
             "Sylvain Durif": 0.05,
@@ -126753,10 +126753,10 @@
           "prices": {
             "Rotimi Amaechi": 0.05,
             "Rabiu Kwankwaso": 0.05,
-            "Peter Obi": 10.5,
-            "Bola Tinubu": 84.5,
+            "Peter Obi": 9.0,
+            "Bola Tinubu": 88.5,
             "Omoyele Sowore": 0.05,
-            "Atiku Abubakar": 2.3,
+            "Atiku Abubakar": 2.85,
             "Seyi Makinde": 0.05,
             "Sandy Onor": 0.05
           }
